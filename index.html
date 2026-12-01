@@ -1,45 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Про мене</title>
-    <style>
-        h1, h2 {
-            text-align: center;
-        }
-        .custom-text {
-            text-decoration: underline;
-            font-weight: bold;
-            color: navy
-            font-family: "Monotype Corsiva", cursive;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Про мене</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: black;
+      margin: 20px;
+    }
+    h1, h2 {
+      text-align: center;
+      color: navy;
+    }
+    .styled-block {
+      text-decoration: underline;
+      font-weight: bold;
+      color: teal;
+      font-family: "Monotype Corsiva", cursive;
+      font-size: 20px;
+    }
+    ul {
+      list-style-type: circle;
+    }
+    .photo {
+      width: 300px;
+      height: auto;
+    }
+  </style>
 </head>
 <body>
-    
-    <h1>Про мене</h1>
-    <p>Це моя перша веб-сторінка.</p>
-    <p class="custom-text">Я навчаюся та створюю свій сайт за допомого HTML та задаю стилі.</p>
+  <h1>Персональна сторінка</h1>
 
-    <hr>
+  <h2>Про мене</h2>
+  <p class="styled-block">
+    Привіт! Мене звати Дмитро, я вивчаю інформатику та вебтехнології.
+  </p>
+  <hr>
 
-    <h2>Мої улюблені предмети</h2>
-    <p>Під час навчання я вивчаю такі дисципліни</p>
-    <ul class="circle-list">
-        <li>Інформатика</li>
-        <li>Веб-розробка</li>
-        <li>Математика</li>
-    </ul>
+  <h2>Мої улюблені навчальні предмети</h2>
+  <p>Нижче наведено перелік предметів, які мені цікаві:</p>
+  <ul>
+    <li>Інформатика</li>
+    <li>Математика</li>
+    <li>Фізика</li>
+    <li>Англійська мова</li>
+  </ul>
+  <hr>
 
-    <hr>
+  <h2>Зображення</h2>
+  <p>Натисніть на зображення, щоб перейти до джерела:</p>
+  <a href="https://example.com" target="_blank">
+    <img class="photo" src="photo.jpg" alt="Приклад зображення">
+  </a>
+  <hr>
 
-    <h2>Зображення та відео</h2>
-    <p>
-        <a href="https://youtu.be/JKRYA5PAKhk?si=wmD8sO0lCUjhNr3X"></a>
-    </p>
+  <h2>Вбудовані матеріали</h2>
+  <p>Приклад вбудованого елемента через iframe:</p>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Відео" allowfullscreen></iframe>
+  <hr>
 
-    <h2>Контактні дані</h2>
-    <p>зі мною можна зв'язатися через навчальну систему</p>
+  <h2>Контактні дані</h2>
+  <p>Електронна пошта: example@email.com</p>
 </body>
-</html> 
+</html>
